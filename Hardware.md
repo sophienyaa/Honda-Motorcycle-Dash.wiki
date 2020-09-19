@@ -20,7 +20,7 @@ This is the current revision, there are many improvments I would like to make to
 
 ## PCB
 
-The PCB is a 2 layer design, 50mm x 86mm to match the footprint of the LCD board. I had them fabricated by PCBWay, however you can of course use any PCB fab you like. I am very happy with the [PCBWay](https://www.pcbway.com/) boards, and I have also used [OSHPark](https://oshpark.com/) in the past and have been happy with their boards also.
+The PCB is a 2 layer design, 50mm x 86mm to match the footprint of the LCD board. I had them fabricated by PCBWay, however you can of course use any PCB fab you like. I am very happy with the [PCBWay](https://www.pcbway.com/) boards, and I have also used [OSHPark](https://oshpark.com/) in the past. I would recomend either of them.
 
 ![The PCB](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/pcb.jpg)
 
