@@ -24,7 +24,7 @@ This is the current revision, there are many improvments I would like to make to
 
 I've includes RS Components part numbers to make it easy to find/order components. Of course you can find them at many other retailers and can substiture parts for equlvilants. 
 
-For some components its cheaper/easier to order from other places like amazon. A good example of this is the ESP32 Module, which I was able to get 4 for the price of one from RS. It pays to shop around but this list will help you get started.
+For some components its cheaper/easier to order from other places like Amazon. A good example of this is the ESP32 Module, which I was able to get four from Amazon for the price of one from RS. It pays to shop around but this list will help you get started.
 
 |Quantity|Part|Value|Package|RS Part Number|
 |--------|----|-----|-------|--------------|
@@ -51,7 +51,7 @@ For some components its cheaper/easier to order from other places like amazon. A
 |1|DB9 Male|Male|DB9|7873767|
 |1|DB9 Female|Female|DB9|7873776 |
 
-
+This list matches the current revision of the board, and is like to change in future revisions.
 
 
 ## Planned improvements
