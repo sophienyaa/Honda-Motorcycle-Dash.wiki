@@ -12,11 +12,21 @@ Power is drawn from the bike's HDS port, which supplies +12V and GND. This is th
 
 ## Schematic
 
-<image here>
+![The Schematic](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/schematic.png)
 
 Please see the <folder> for the EAGLE CAD schematic and board files.
 
 This is the current revision, there are many improvments I would like to make to it, and if you have ideas I'd love to hear them.
+
+## PCB
+
+The PCB is a 2 layer design, 50mm x 86mm to match the footprint of the LCD board. I had them fabricated by PCBWay, however you can of course use any PCB fab you like. I am very happy with the [PCBWay](https://www.pcbway.com/) boards, and I have also used [OSHPark](https://oshpark.com/) in the past and have been happy with their boards also.
+
+![The PCB](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/pcb.jpg)
+
+I did make an error in the first run of PCBs resulting in a trace needing to be cut for the boards to work. This has been corrected in the EAGLE CAD files in the repo, so won't be an issue if you were to get boards made.
+
+Like anything open source, you should check the files yourself and I would highly encourage submission of improvements to my designs! Just raise a pull request.
 
 ## Bill of Materials (BOM)
 
