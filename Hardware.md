@@ -24,26 +24,31 @@ This is the current revision, there are many improvments I would like to make to
 
 |Quantity|Part|Value|Package|RS Part Number|
 |--------|----|-----|-------|--------------|
-|1|Resistor|510 Ohm|0805||
-|2|Resistor|1k Ohm|0805||
-|1|Resistor|1.7k Ohm|0805||
-|1|Resistor|3.1k Ohm|0805||
-|1|Resistor|10k Ohm|0805||
-|3|Capacitor|100 NF|0805||
-|2|Capacitor|10 UF|0805||
-|2|Capacitor|100 UF|SV-E/F||
-|2|Capacitor|330 UF|SV-D||
-|2|Diode|TBC|SOD-123||
-|2|Switching Reg|LM2575S|TO263-5||
-|2|Inductor|330 uH|MS85||
-|1|ISO 9141 Interface|L9637D|ESP32||
-|1|Microcontroller|ESP32|SO08||
-|2|Pin header|1x4/90|2.54mm||
-|2|Pin header|1x4/90|2.54mm||
-|1|Pin header|1x2/90|2.54mm||
-|1|Pin header|1x3/90|2.54mm||
-|1|Pin header|1x9/90|2.54mm||
-|1|Pin socket|1x8|2.54mm||
+|1|Resistor|510 Ohm|0805|8280728|
+|2|Resistor|1k Ohm|0805|7217741|
+|1|Resistor|1.7k Ohm|0805|7086196|
+|1|Resistor|3.1k Ohm|0805|8405217|
+|1|Resistor|10k Ohm|0805|7217016|
+|3|Capacitor|100 NF|0805|6480957|
+|2|Capacitor|10 UF|0805|6911161|
+|2|Capacitor|100 UF|SV-E/F|8675536|
+|2|Capacitor|330 UF|SV-D|8675573|
+|2|Diode|1N5819|SOD-123|7082197|
+|2|Switching Reg|LM2575S|TO263-5|7737686|
+|2|Inductor|330 uH|MS85|7272047|
+|1|ISO 9141 Interface|L9637D|SO08|6864857|
+|1|Microcontroller|ESP32|ESP32|1697594|
+|2|Pin header|1x4/90|2.54mm|2518654|
+|2|Pin header|1x4/90|2.54mm|2518654|
+|1|Pin header|1x2/90|2.54mm|2518654|
+|1|Pin header|1x3/90|2.54mm|2518654|
+|1|Pin header|1x9/90|2.54mm|2518654|
+|1|Pin socket|1x8|2.54mm|2518193|
+|1|DB9 Male|Male|DB9|7873767|
+|1|DB9 Female|Female|DB9|7873776 |
+
+
+
 
 ## Planned improvements
 
