@@ -2,9 +2,15 @@
 
 The current case design is a simple rectangle with rounded corners. It is designed to be 3D printed in two parts
 
-front img
+![View of the Front Inside](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/front1.png)
+View of the front (Inside the case)
 
-back img
+![View of the Front Outside](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/front2.png)
+View of the front (Outside the case)
+
+![View of the Back](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/back.png)
+View of the back panel
+
 
 ## Display window
 
