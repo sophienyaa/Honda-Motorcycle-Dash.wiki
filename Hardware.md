@@ -1,5 +1,3 @@
-# Hardware
-
 ## Overview
 
 The core of the device is an Espressif ESP32 SoC. This is a low cost, extremely versatile microcontroller with Bluetooth/Bluetooth LE, WiFi and 512k of RAM.
