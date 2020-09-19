@@ -14,7 +14,7 @@ Power is drawn from the bike's HDS port, which supplies +12V and GND. This is th
 
 ![The Schematic](https://raw.githubusercontent.com/mickwheelz/Honda-Motorcycle-Dash/master/img/schematic.png)
 
-Please see the <folder> for the EAGLE CAD schematic and board files.
+Please see [here](https://github.com/mickwheelz/Honda-Motorcycle-Dash/tree/master/pcb/bike-dash) for the EAGLE CAD schematic and board files.
 
 This is the current revision, there are many improvments I would like to make to it, and if you have ideas I'd love to hear them.
 
