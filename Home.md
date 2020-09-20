@@ -4,6 +4,10 @@ This project is still very much in its 'Alpha' stage, so things may not be worki
 
 The project is licnesed under GPLv3
 
+## Compatability
+
+If you would like to know if this will work on your bike, go  [here](https://github.com/mickwheelz/Honda-Motorcycle-Dash/wiki/Compatability). This page is very much a work in progress. If you've tried it on your bike, please raise an [issue](https://github.com/mickwheelz/Honda-Motorcycle-Dash/issues) to let me know!
+
 ## Hardware
 
 If you would like to know more about the hardware, go [here](https://github.com/mickwheelz/Honda-Motorcycle-Dash/wiki/Hardware). This page is largely complete.
