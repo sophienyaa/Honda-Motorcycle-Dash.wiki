@@ -34,9 +34,11 @@ I've includes RS Components part numbers to make it easy to find/order component
 
 For some components its cheaper/easier to order from other places like Amazon. A good example of this is the ESP32 Module, which I was able to get four from [Amazon](https://www.amazon.co.uk/ESPRESSIF-4pcs-ESP32-WROOM-32-ESP32-Module/dp/B07DB9YP7Q/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=esp32+wroom&dchild=1&keywords=esp32+wroom&pd_rd_i=B07DB9YP7Q&pd_rd_r=fcf423e8-b64d-4a4a-ae2e-612935c0609e&pd_rd_w=ENfkQ&pd_rd_wg=3mf7Y&pf_rd_p=ba92afbe-09e9-4279-8d35-38afcfcf7154&pf_rd_r=VQH7G5C8T35AJVJTREVK&psc=1&qid=1600508846&sr=1-1-fdbae751-0fa5-4c0f-900b-865654896618) for the just over the price of one from RS. 
 
-The display used is available on Amazon [here](https://www.amazon.co.uk/Digital-Voltage-Display-240%C3%97320-ILI9341/dp/B07QS6BCGK/ref=sxts_sxwds-bia-wc-p13n1_0?crid=2YEGVHGMSJLCT&cv_ct_cx=ili9341&dchild=1&keywords=ili9341&pd_rd_i=B07QS6BCGK&pd_rd_r=88cffd19-6c35-42fd-a2e4-1d3131a3b218&pd_rd_w=GqLBC&pd_rd_wg=KwRNl&pf_rd_p=ba92afbe-09e9-4279-8d35-38afcfcf7154&pf_rd_r=DSB48CGJGNN3Q990D09G&psc=1&qid=1600508731&sprefix=ili9%2Caps%2C164&sr=1-1-fdbae751-0fa5-4c0f-900b-865654896618) and from most chinese retails (e.g Aliexpress, Banggood, etc)
+The display used is available on Amazon [here](https://www.amazon.co.uk/Digital-Voltage-Display-240%C3%97320-ILI9341/dp/B07QS6BCGK/) and from most chinese retails (e.g Aliexpress, Banggood, etc)
 
 It pays to shop around but this list will help you get started.
+
+### BOM For the display device logic board
 
 |Quantity|Part|Value|Package|RS Part Number|
 |--------|----|-----|-------|--------------|
@@ -62,7 +64,19 @@ It pays to shop around but this list will help you get started.
 |1|Pin socket|1x8|2.54mm|2518193|
 |1|DB9 Male|Male|DB9|7873767|
 |1|DB9 Female|Female|DB9|7873776|
-|1|ILI9341 Display|320x240|2.8"||
+
+
+### Other items (Cable, Display, Sensors, etc)
+
+|Quantity|Part|Manufatrurer|Part Number|Description|Supplier Used|
+|--------|----|------------|-----------|-----------|-------------|
+|1|Display Module|Generic|ILI9341|2.8" SPI TFT LCD|[Amazon](https://www.amazon.co.uk/Digital-Voltage-Display-240%C3%97320-ILI9341/dp/B07QS6BCGK/)|
+|1|4 Way Connector|Sumitomo|6187-4441|Plug for the HDS port on the bike|[AutoClick](https://www.auto-click.co.uk/6187-4441)|
+|1|Temperature Sensor|Generic|DHT22|For measuring ambient temp & humiditiy|[Amazon](https://www.amazon.co.uk/AZDelivery-Temperature-Humidity-Raspberry-including/dp/B078SVZB1X/)|
+|1|GPS Module|Generic||GPS for accurate speed, etc|[Amazon](https://www.amazon.co.uk/gp/product/B0783H7BLW/)|
+
+
+
 
 
 This list matches the current revision of the board, and is like to change in future revisions.
